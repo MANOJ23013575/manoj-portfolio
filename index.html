@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Manoj K | Software Developer</title>
+    <meta
+      name="description"
+      content="Manoj K — Software Developer, Full Stack &amp; AI Enthusiast. Portfolio showcasing software engineering, artificial intelligence, IoT, and web applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Manoj K | Software Developer" />
+    <meta
+      property="og:description"
+      content="Software Developer, Full Stack &amp; AI Enthusiast. Explore projects, skills, and private correspondence."
+    />
+    <meta property="og:image" content="/assets/portrait.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Manoj K | Software Developer" />
+    <meta
+      name="twitter:description"
+      content="Software Developer, Full Stack &amp; AI Enthusiast."
+    />
+    <meta name="twitter:image" content="/assets/portrait.png" />
+    <script>
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.dataset.theme = saved;
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute('content', saved);
+        } else {
+          document.documentElement.dataset.theme = 'light';
+          var metaDefault = document.querySelector('meta[name="color-scheme"]');
+          if (metaDefault) metaDefault.setAttribute('content', 'light');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
